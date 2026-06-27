@@ -1,7 +1,8 @@
 
-  # E-commerce Website UI Design
+  # Egyption Accsessories Website
 
-  This is a code bundle for E-commerce Website UI Design. The original project is available at https://www.figma.com/design/kv3qjVPL8k7BzJndWCbIPI/E-commerce-Website-UI-Design.
+  This is a code bundle for Nefertari Website Design. The project is available at
+  https://nefertari-theta.vercel.app/
 
   ## Running the code
 
