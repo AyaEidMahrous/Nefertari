@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 60" fill="none">
+  <circle cx="30" cy="30" r="28" stroke="#C4973E" stroke-width="1.5"/>
+  <path d="M30 8 C26.5 13 23 18 25.5 23 C27.5 19.5 30 16 30 16 C30 16 32.5 19.5 34.5 23 C37 18 33.5 13 30 8Z"
+    fill="#C4973E" opacity="0.85"/>
+  <path d="M18 17 L18 43 M18 17 L42 43 M42 17 L42 43"
+    stroke="#C4973E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="68" y="24" font-family="Georgia, 'Times New Roman', serif"
+    font-size="22" font-weight="600" fill="#FAF7F1" letter-spacing="1">Nefertari</text>
+  <text x="68" y="42" font-family="Arial, sans-serif"
+    font-size="8.5" font-weight="400" fill="#C4973E" letter-spacing="3.5">HANDCRAFTED SINCE 2019</text>
+</svg>
